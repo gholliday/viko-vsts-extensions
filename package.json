@@ -19,7 +19,6 @@
   "dependencies": {
     "html-entities": "^1.2.0",
     "node-trx": "^0.7",
-    "ssl-root-cas": "^1.2",
     "unzip": "^0.1.11",
     "vso-node-api": "^5.1",
     "vss-web-extension-sdk": "^5.131.0",

@@ -7,13 +7,9 @@ import {Feature,Scenario,EntityIds,SuiteTestCases} from  './specflow';
 import Q = require('q');
 import path = require('path');
 
-
-
 export class ApiHelper {
     private webApi : vm.WebApi;
     constructor() {
-        //inject certificates
-        require('ssl-root-cas').inject().addFile(__dirname + '/ssl/GeneralRootCA.cer');
         let authtype;
         var uri = tl.getVariable("System.TeamFoundationCollectionUri") || tl.getInput('apiurl');
         console.log(tl.getInput("authtype"));
